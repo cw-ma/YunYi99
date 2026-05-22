@@ -11,7 +11,7 @@
   ⬇️点击查看视频
 
   <a href="https://www.bilibili.com/video/BV1DrASzEE7H" target="_blank">
-  <img src="images/cover.png" width="400"></a>
+  <img src="./images/cover.png" width="400"></a>
 
 - [云熠大事记](./note.md)
   - 剧集
